@@ -1,1 +1,17 @@
-{}
+{
+    "FlagCounter": {
+        "CacheDescription": "المدة بالثواني",
+        "CacheIntroduction": "لتجنب الحمل المستمر على ملقم piwik، ستُخزّن بيانات البلدان مؤقتًا للمدة المحددة.",
+        "CacheTime": "مدة صلاحية ذاكرة التخزين المؤقت",
+        "Font": "عائلة الخطوط",
+        "FontColor": "لون الخط",
+        "FontSize": "حجم الخط",
+        "GeneratorDescription": "يمكنك أدناه اختيار بعض خيارات الإعداد لإنشاء عنوان URL للصورة أو iframe المراد تضمينه في موقعك.",
+        "HideFlag": "إخفاء الأعلام",
+        "NumberOfColumns": "عدد الأعمدة",
+        "NumberOfRows": "عدد الصفوف",
+        "PluginDescription": "تتيح لك هذه الإضافة تضمين إحصاء بسيط في موقعك يعرض أعلام البلدان التي أتى منها زوارك ومرات الوصول منها.",
+        "ShowCountryCode": "عرض رمز البلد",
+        "UrlToImage": "عنوان URL لصورة FlagCounter"
+    }
+}
