@@ -1,5 +1,17 @@
 {
     "FlagCounter": {
-        "CacheTime": "Thời gian lưu trữ bộ đệm"
+        "CacheDescription": "thời lượng tính bằng giây",
+        "CacheIntroduction": "Để tránh gây tải liên tục cho máy chủ piwik, dữ liệu quốc gia sẽ được lưu trong bộ nhớ đệm trong khoảng thời gian đã cho.",
+        "CacheTime": "Thời gian lưu trữ bộ đệm",
+        "Font": "Họ phông chữ",
+        "FontColor": "Màu chữ",
+        "FontSize": "Cỡ chữ",
+        "GeneratorDescription": "Bên dưới, bạn có thể chọn một số tùy chọn cấu hình để tạo URL cho hình ảnh/iframe cần đưa vào trang web.",
+        "HideFlag": "Ẩn cờ",
+        "NumberOfColumns": "Số cột",
+        "NumberOfRows": "Số hàng",
+        "PluginDescription": "Tiện ích này cho phép bạn thêm thống kê đơn giản vào trang web, hiển thị cờ và lượt tương tác của các quốc gia mà khách truy cập đến từ đó.",
+        "ShowCountryCode": "Hiển thị mã quốc gia",
+        "UrlToImage": "URL hình ảnh FlagCounter"
     }
 }

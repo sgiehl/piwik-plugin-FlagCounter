@@ -1,1 +1,17 @@
-{}
+{
+    "FlagCounter": {
+        "CacheDescription": "משך בשניות",
+        "CacheIntroduction": "כדי למנוע עומס מתמשך על שרת piwik, נתוני המדינות יישמרו במטמון למשך הזמן שנקבע.",
+        "CacheTime": "משך חיי המטמון",
+        "Font": "משפחת גופנים",
+        "FontColor": "צבע גופן",
+        "FontSize": "גודל גופן",
+        "GeneratorDescription": "למטה אפשר לבחור כמה אפשרויות הגדרה כדי ליצור את כתובת ה-URL של התמונה או ה-iframe לשילוב באתר שלכם.",
+        "HideFlag": "הסתרת דגלים",
+        "NumberOfColumns": "מספר עמודות",
+        "NumberOfRows": "מספר שורות",
+        "PluginDescription": "תוסף זה מאפשר לשלב באתר שלכם נתון סטטיסטי פשוט המציג את הדגלים ומספר הפניות של המדינות שמהן הגיעו המבקרים.",
+        "ShowCountryCode": "הצגת קוד המדינה",
+        "UrlToImage": "כתובת URL לתמונת FlagCounter"
+    }
+}

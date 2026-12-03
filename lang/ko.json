@@ -1,1 +1,17 @@
-{}
+{
+    "FlagCounter": {
+        "CacheDescription": "초 단위",
+        "CacheIntroduction": "piwik 서버에 지속적인 부하가 발생하지 않도록 국가 데이터를 지정한 시간 동안 캐시합니다.",
+        "CacheTime": "캐시 유지 시간",
+        "Font": "글꼴",
+        "FontColor": "글꼴 색상",
+        "FontSize": "글꼴 크기",
+        "GeneratorDescription": "아래에서 설정 옵션을 선택하여 웹사이트에 삽입할 이미지 또는 iframe의 URL을 생성할 수 있습니다.",
+        "HideFlag": "국기 숨기기",
+        "NumberOfColumns": "열 수",
+        "NumberOfRows": "행 수",
+        "PluginDescription": "방문자가 유입된 국가의 국기와 히트 수를 보여 주는 간단한 통계를 웹사이트에 삽입할 수 있는 플러그인입니다.",
+        "ShowCountryCode": "국가 코드 표시",
+        "UrlToImage": "FlagCounter 이미지 URL"
+    }
+}
