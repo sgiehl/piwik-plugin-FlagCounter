@@ -1,1 +1,17 @@
-{}
+{
+    "FlagCounter": {
+        "CacheDescription": "időtartam másodpercben",
+        "CacheIntroduction": "A Piwik-szerver folyamatos terhelésének elkerülése érdekében az országadatok a megadott ideig gyorsítótárazásra kerülnek.",
+        "CacheTime": "A gyorsítótár élettartama",
+        "Font": "Betűcsalád",
+        "FontColor": "Betűszín",
+        "FontSize": "Betűméret",
+        "GeneratorDescription": "Az alábbi beállításokkal létrehozhatja a webhelybe beágyazandó kép vagy iframe URL-címét.",
+        "HideFlag": "Zászlók elrejtése",
+        "NumberOfColumns": "Oszlopok száma",
+        "NumberOfRows": "Sorok száma",
+        "PluginDescription": "Ez a bővítmény egyszerű statisztikát ágyaz be a webhelyébe, amely megmutatja a látogatók származási országainak zászlóit és találatszámait.",
+        "ShowCountryCode": "Országkód megjelenítése",
+        "UrlToImage": "A FlagCounter-kép URL-címe"
+    }
+}
