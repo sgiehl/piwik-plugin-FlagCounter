@@ -1,9 +1,17 @@
 {
     "FlagCounter": {
-        "NumberOfRows": "Ridade arv",
-        "HideFlag": "Peida lipud",
+        "CacheDescription": "aeg sekundites",
+        "CacheIntroduction": "Piwiki serveri pideva koormuse vältimiseks hoitakse riigiandmeid määratud aja jooksul vahemälus.",
+        "CacheTime": "Vahemälu säilitusaeg",
         "Font": "Kirjastiil",
+        "FontColor": "Kirja värv",
         "FontSize": "Kirja suurus",
-        "FontColor": "Kirja värv"
+        "GeneratorDescription": "Allpool saad valida seadistusvalikuid, et genereerida oma veebilehele lisatava pildi või iframe'i URL.",
+        "HideFlag": "Peida lipud",
+        "NumberOfColumns": "Veergude arv",
+        "NumberOfRows": "Ridade arv",
+        "PluginDescription": "See lisatarkvara võimaldab lisada sinu veebilehele lihtsa statistika, mis näitab külastajate päritoluriikide lippe ja tabamuste arvu.",
+        "ShowCountryCode": "Näita riigikoodi",
+        "UrlToImage": "FlagCounteri pildi URL"
     }
 }
