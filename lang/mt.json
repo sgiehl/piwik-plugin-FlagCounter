@@ -1,1 +1,17 @@
-{}
+{
+    "FlagCounter": {
+        "CacheDescription": "ammont f'sekondi",
+        "CacheIntroduction": "Biex tiġi evitata tagħbija permanenti fuq is-server ta' piwik, id-data tal-pajjiżi tinżamm fil-cache għall-ħin mogħti.",
+        "CacheTime": "Tul tal-ħajja tal-cache",
+        "Font": "Familja tat-tipa",
+        "FontColor": "Kulur tat-tipa",
+        "FontSize": "Daqs tat-tipa",
+        "GeneratorDescription": "Hawn taħt tista' tagħżel xi għażliet ta' konfigurazzjoni biex tiġġenera l-url għall-immaġni/iframe li għandu jiġi inkluż fis-sit web tiegħek.",
+        "HideFlag": "Aħbi l-bnadar",
+        "NumberOfColumns": "Numru ta' kolonni",
+        "NumberOfRows": "Numru ta' ringieli",
+        "PluginDescription": "Dan il-plugin jippermettilek tinkludi statistika sempliċi fis-sit web tiegħek li turi l-bnadar u l-hits tal-pajjiżi li minnhom ġew il-viżitaturi tiegħek.",
+        "ShowCountryCode": "Uri l-kodiċi tal-pajjiż",
+        "UrlToImage": "URL għall-immaġni ta' FlagCounter"
+    }
+}
