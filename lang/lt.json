@@ -1,11 +1,17 @@
 {
     "FlagCounter": {
-        "NumberOfRows": "Eilučių skaičius",
-        "NumberOfColumns": "Stulpelių skaičius",
-        "ShowCountryCode": "Rodyti šalies kodą",
-        "HideFlag": "Slėpti vėliavas",
+        "CacheDescription": "trukmė sekundėmis",
+        "CacheIntroduction": "Kad Piwik serveris nebūtų nuolat apkraunamas, šalių duomenys nurodytą laiką bus saugomi podėlyje.",
+        "CacheTime": "Podėlio galiojimo trukmė",
         "Font": "Šriftų šeima",
+        "FontColor": "Šrifto spalva",
         "FontSize": "Šrifto dydis",
-        "FontColor": "Šrifto spalva"
+        "GeneratorDescription": "Toliau galite pasirinkti kelias konfigūravimo parinktis ir sugeneruoti vaizdo arba iframe URL, kurį įterpsite į savo svetainę.",
+        "HideFlag": "Slėpti vėliavas",
+        "NumberOfColumns": "Stulpelių skaičius",
+        "NumberOfRows": "Eilučių skaičius",
+        "PluginDescription": "Šis įskiepis leidžia svetainėje pateikti paprastą statistiką su šalių, iš kurių atvyko lankytojai, vėliavomis ir veiksmų skaičiumi.",
+        "ShowCountryCode": "Rodyti šalies kodą",
+        "UrlToImage": "FlagCounter vaizdo URL"
     }
 }

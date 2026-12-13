@@ -1,1 +1,17 @@
-{}
+{
+    "FlagCounter": {
+        "CacheDescription": "ilgums sekundēs",
+        "CacheIntroduction": "Lai izvairītos no pastāvīgas piwik servera slodzes, valstu dati tiks glabāti kešatmiņā norādīto laiku.",
+        "CacheTime": "Kešatmiņas glabāšanas laiks",
+        "Font": "Fonta saime",
+        "FontColor": "Fonta krāsa",
+        "FontSize": "Fonta lielums",
+        "GeneratorDescription": "Tālāk varat izvēlēties konfigurācijas opcijas, lai ģenerētu attēla/iframe URL iekļaušanai savā vietnē.",
+        "HideFlag": "Paslēpt karogus",
+        "NumberOfColumns": "Kolonnu skaits",
+        "NumberOfRows": "Rindu skaits",
+        "PluginDescription": "Šis spraudnis ļauj vietnē iekļaut vienkāršu statistiku ar to valstu karogiem un pieprasījumu skaitu, no kurām ieradušies apmeklētāji.",
+        "ShowCountryCode": "Rādīt valsts kodu",
+        "UrlToImage": "FlagCounter attēla URL"
+    }
+}
