@@ -125,7 +125,7 @@
       <div>
         <Field
             uicontrol="checkbox"
-            name="showcode"
+            name="hideflag"
             :model-value="hideflag"
             @update:model-value="hideflag = $event;"
             :title="translate('FlagCounter_HideFlag')"

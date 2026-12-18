@@ -19,8 +19,8 @@ GD library including ttf support.
   - date: date to display
   - cols: count of columns to display (default 2)
   - rows: count of rows to display (default 5)
-  - showflag: show flags (default 1)
-  - showcountryode: show country codes (default 0)
+  - showflag: show flags (default 1; flags can only be hidden if `showcode=1`)
+  - showcode: show country codes (default 0)
   - font: font family to use
   - fontsize: font size to use (between 2 and 30; default 12)
   - fontcolor: font color to use (rgb value; default 0,0,0)
