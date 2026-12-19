@@ -1,5 +1,17 @@
 {
     "FlagCounter": {
-        "ShowCountryCode": "Zobraziť kód krajiny"
+        "CacheDescription": "hodnota v sekundách",
+        "CacheIntroduction": "Údaje o krajinách sa budú na zadaný čas ukladať do vyrovnávacej pamäte, aby server piwik nebol neustále zaťažovaný.",
+        "CacheTime": "Životnosť vyrovnávacej pamäte",
+        "Font": "Rodina písma",
+        "FontColor": "Farba písma",
+        "FontSize": "Veľkosť písma",
+        "GeneratorDescription": "Nižšie môžete vybrať možnosti konfigurácie na vygenerovanie URL adresy obrázka alebo rámca iframe, ktorý vložíte na svoj web.",
+        "HideFlag": "Skryť vlajky",
+        "NumberOfColumns": "Počet stĺpcov",
+        "NumberOfRows": "Počet riadkov",
+        "PluginDescription": "Tento plugin umožňuje vložiť na web jednoduchú štatistiku s vlajkami a počtom prístupov z krajín, z ktorých prišli návštevníci.",
+        "ShowCountryCode": "Zobraziť kód krajiny",
+        "UrlToImage": "URL adresa obrázka FlagCounter"
     }
 }
