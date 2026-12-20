@@ -1,1 +1,17 @@
-{}
+{
+    "FlagCounter": {
+        "CacheDescription": "fjöldi sekúndna",
+        "CacheIntroduction": "Til að forðast stöðugt álag á Piwik þjóninn eru landsgögnin geymd í skyndiminni í tilgreindan tíma.",
+        "CacheTime": "Líftími skyndiminnis",
+        "Font": "Leturgerð",
+        "FontColor": "Leturlitur",
+        "FontSize": "Leturstærð",
+        "GeneratorDescription": "Hér að neðan geturðu valið stillingar til að búa til vefslóðina fyrir myndina/iframe-ið sem á að setja inn á vefinn þinn.",
+        "HideFlag": "Fela fána",
+        "NumberOfColumns": "Fjöldi dálka",
+        "NumberOfRows": "Fjöldi raða",
+        "PluginDescription": "Þessi íbót gerir þér kleift að setja einfalda tölfræði inn á vefinn þinn sem sýnir fána landanna sem gestirnir þínir komu frá og fjölda heimsókna frá hverju þeirra.",
+        "ShowCountryCode": "Sýna landskóða",
+        "UrlToImage": "Vefslóð FlagCounter myndar"
+    }
+}
