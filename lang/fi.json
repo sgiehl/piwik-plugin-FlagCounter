@@ -1,13 +1,17 @@
 {
     "FlagCounter": {
         "CacheDescription": "pituus sekunneissa",
+        "CacheIntroduction": "Jotta Piwik-palvelinta ei kuormitettaisi jatkuvasti, maatiedot tallennetaan välimuistiin annetuksi ajaksi.",
         "CacheTime": "Välimuistin kestoaika",
         "Font": "Kirjaisinperhe",
         "FontColor": "Fontin väri",
         "FontSize": "Fontin koko",
+        "GeneratorDescription": "Alla voit valita asetuksia, joilla luodaan verkkosivustollesi upotettavan kuvan/iframen URL-osoite.",
         "HideFlag": "Piilota liput",
         "NumberOfColumns": "Sarakkeiden määrä",
         "NumberOfRows": "Rivien määrä",
-        "ShowCountryCode": "Näytä maakoodi"
+        "PluginDescription": "Tämän lisäosan avulla voit lisätä verkkosivustollesi yksinkertaisen tilaston, joka näyttää niiden maiden liput ja osumat, joista kävijäsi tulivat.",
+        "ShowCountryCode": "Näytä maakoodi",
+        "UrlToImage": "FlagCounter-kuvan URL-osoite"
     }
 }

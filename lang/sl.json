@@ -1,1 +1,17 @@
-{}
+{
+    "FlagCounter": {
+        "CacheDescription": "vrednost v sekundah",
+        "CacheIntroduction": "Da strežnik piwik ne bi bil stalno obremenjen, se podatki o državah za določeni čas shranijo v predpomnilnik.",
+        "CacheTime": "Čas veljavnosti predpomnilnika",
+        "Font": "Družina pisave",
+        "FontColor": "Barva pisave",
+        "FontSize": "Velikost pisave",
+        "GeneratorDescription": "Spodaj lahko izberete nastavitve za ustvarjanje URL-ja slike ali okvirja iframe, ki ga boste vključili na spletno mesto.",
+        "HideFlag": "Skrij zastave",
+        "NumberOfColumns": "Število stolpcev",
+        "NumberOfRows": "Število vrstic",
+        "PluginDescription": "Ta vtičnik omogoča, da na spletno mesto vključite preprosto statistiko z zastavami in zadetki držav, iz katerih prihajajo obiskovalci.",
+        "ShowCountryCode": "Prikaži kodo države",
+        "UrlToImage": "URL slike FlagCounter"
+    }
+}
