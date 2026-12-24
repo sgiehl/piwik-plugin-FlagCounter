@@ -1,1 +1,17 @@
-{}
+{
+    "FlagCounter": {
+        "CacheDescription": "cantidade en segundos",
+        "CacheIntroduction": "Para evitar unha carga permanente do servidor de piwik, os datos dos países gárdanse na caché durante o tempo indicado.",
+        "CacheTime": "Duración da caché",
+        "Font": "Tipo de letra",
+        "FontColor": "Cor da letra",
+        "FontSize": "Tamaño da letra",
+        "GeneratorDescription": "A continuación pode escoller algunhas opcións de configuración para xerar o URL da imaxe ou do iframe que se incluirá no seu sitio web.",
+        "HideFlag": "Agochar as bandeiras",
+        "NumberOfColumns": "Número de columnas",
+        "NumberOfRows": "Número de filas",
+        "PluginDescription": "Este complemento permítelle incluír no seu sitio web unha estatística sinxela que mostra as bandeiras e as accións rexistradas dos países dos que veñen os seus visitantes.",
+        "ShowCountryCode": "Mostrar o código do país",
+        "UrlToImage": "URL da imaxe de FlagCounter"
+    }
+}
